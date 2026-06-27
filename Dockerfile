@@ -1,5 +1,5 @@
-# Stage 1: Build
-FROM node:22-alpine AS builder
+# Stage 1
+FROM node:22 AS builder
 
 WORKDIR /app
 
@@ -11,8 +11,8 @@ COPY . .
 
 RUN npm run build
 
-# Stage 2: Production
-FROM node:22-alpine
+# Stage 2
+FROM node:22
 
 WORKDIR /app
 
