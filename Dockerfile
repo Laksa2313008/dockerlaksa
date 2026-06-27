@@ -1,4 +1,4 @@
-# Stage 1
+# Stage 1: Build
 FROM node:22 AS builder
 
 WORKDIR /app
@@ -11,7 +11,7 @@ COPY . .
 
 RUN npm run build
 
-# Stage 2
+# Stage 2: Production
 FROM node:22
 
 WORKDIR /app
